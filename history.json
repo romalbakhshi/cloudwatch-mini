@@ -1,0 +1,232 @@
+[
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T00:22:36",
+    "status_code": 200,
+    "seconds": 0.1,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T00:22:36",
+    "status_code": 200,
+    "seconds": 0.13,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T00:22:36",
+    "status_code": 404,
+    "seconds": 0.27,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T00:22:36",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T00:24:06",
+    "status_code": 200,
+    "seconds": 0.1,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T00:24:06",
+    "status_code": 200,
+    "seconds": 0.15,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T00:24:06",
+    "status_code": 404,
+    "seconds": 0.19,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T00:24:06",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T00:24:12",
+    "status_code": 200,
+    "seconds": 0.09,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T00:24:12",
+    "status_code": 200,
+    "seconds": 0.16,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T00:24:12",
+    "status_code": 404,
+    "seconds": 0.11,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T00:24:12",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T00:24:14",
+    "status_code": 200,
+    "seconds": 0.09,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T00:24:14",
+    "status_code": 200,
+    "seconds": 0.15,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T00:24:14",
+    "status_code": 404,
+    "seconds": 0.1,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T00:24:14",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T00:25:52",
+    "status_code": 200,
+    "seconds": 0.09,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T00:25:52",
+    "status_code": 200,
+    "seconds": 0.13,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T00:25:52",
+    "status_code": 404,
+    "seconds": 0.09,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T00:25:52",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T07:17:13",
+    "status_code": 200,
+    "seconds": 3.43,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T07:17:17",
+    "status_code": 200,
+    "seconds": 0.29,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T07:17:17",
+    "status_code": 404,
+    "seconds": 0.33,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T07:17:18",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T07:18:28",
+    "status_code": 200,
+    "seconds": 3.27,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T07:18:32",
+    "status_code": 200,
+    "seconds": 0.21,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T07:25:08",
+    "status_code": 200,
+    "seconds": 0.2,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T07:25:08",
+    "status_code": 200,
+    "seconds": 0.3,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T07:25:09",
+    "status_code": 404,
+    "seconds": 0.31,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T07:25:09",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-11-27T07:25:53",
+    "status_code": 200,
+    "seconds": 0.18,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-11-27T07:25:54",
+    "status_code": 200,
+    "seconds": 3.38,
+    "status": "SLOW"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-11-27T07:25:57",
+    "status_code": 404,
+    "seconds": 0.28,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-11-27T07:25:58",
+    "status": "DOWN",
+    "error": "ConnectionError"
+  }
+]
