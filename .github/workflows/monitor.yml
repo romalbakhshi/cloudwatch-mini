@@ -2,6 +2,7 @@ name: CloudWatch Mini
 
 on:
   schedule:
+    # Runs every 5 minutes (time in UTC)
     - cron: "*/5 * * * *"
   workflow_dispatch:
 
