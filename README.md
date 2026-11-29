@@ -1,4 +1,4 @@
-[README_3.md](https://github.com/user-attachments/files/35585434/README_3.md)
+[README_3.md](https://github.com/user-attachments/files/35585738/README_3.md)
 # ☁️ CloudWatch Mini
 
 This is my final project for the Python course at **ReDI School Munich**.
@@ -126,10 +126,29 @@ When I started a run by hand at the same minute as the automatic run, the second
 
 ---
 
+
 ## How I worked
 
-I built this project step by step over about one week. I used an AI tutor (Claude) to explain concepts, check my code and help me find bugs, and I created, typed and tested everything myself.
+I built this project step by step over about one week, using what I learned in the ReDI Python course: variables, lists, dictionaries, functions, loops, `if/else`, `try/except` and working with JSON files.
 
+I used an AI assistant (Claude) as a tutor. It explained new concepts me find bugs.
+
+What I did myself:
+
+- set up the project, the virtual environment and Git on my Mac
+- wrote and tested the monitor (`monitor.py`) step by step, and I understand every line
+- created the Telegram bot, GitHub Secrets, the GitHub token and the cron-job.org job
+- tested and debugged every step by reading the error messages
+- solved the Git conflicts, the leaked tokens and the 403 error
+
+What the AI wrote for me:
+
+- the status page with the charts (`build_page.py`)
+- the GitHub Actions workflow (`.github/workflows/monitor.yml`)
+
+I added them to my project, tested them and fixed problems with them, and I now how they work.
+
+I can explain every part of this project.
 ---
 
 **Romal Bakhshi** · ReDI School Munich · Python course
