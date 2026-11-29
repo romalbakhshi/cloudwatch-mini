@@ -92,29 +92,48 @@ def build_card(number, url, stats):
 
 
 def build_chart_script(number, results):
-    # labels → the time of each check, like "18:05"
-    # values → the response time; None (no answer) becomes a GAP in the chart
+    # labels   → date AND time of each check, like "29.11. 21:10"
+    # values   → the response time; None (no answer) becomes a GAP in the chart
+    # statuses → UP / SLOW / PROBLEM / DOWN for each check (shown when hovering)
     recent = results[-MAX_POINTS:]
-    labels = [to_local(r["checked_at"]).strftime("%H:%M") for r in recent]
+    labels = [to_local(r["checked_at"]).strftime("%d.%m. %H:%M")
+              for r in recent]
     values = [r.get("seconds") for r in recent]
+    statuses = [r["status"] for r in recent]
 
     # json.dumps → turn Python lists into JavaScript lists (None becomes null)
+    # interaction "index" + intersect false → the tooltip follows the mouse/finger
+    #                                         anywhere on the chart, like a trading chart
+    # pointHoverRadius → a dot appears on the line at the hovered point
+    # callbacks.label  → the tooltip text, like "0.53 s · UP"
     return f"""
-    new Chart(document.getElementById("chart-{number}"), {{
-      type: "line",
-      data: {{
-        labels: {json.dumps(labels)},
-        datasets: [{{ data: {json.dumps(values)}, borderColor: "#2563eb",
-                     borderWidth: 2, pointRadius: 0, tension: 0.25 }}]
-      }},
-      options: {{
-        plugins: {{ legend: {{ display: false }} }},
-        scales: {{
-          y: {{ beginAtZero: true, title: {{ display: true, text: "seconds" }} }},
-          x: {{ ticks: {{ maxTicksLimit: 6 }} }}
+    (function () {{
+      const statuses = {json.dumps(statuses)};
+      new Chart(document.getElementById("chart-{number}"), {{
+        type: "line",
+        data: {{
+          labels: {json.dumps(labels)},
+          datasets: [{{ data: {json.dumps(values)}, borderColor: "#2563eb",
+                       borderWidth: 2, pointRadius: 0, pointHoverRadius: 5,
+                       tension: 0.25 }}]
+        }},
+        options: {{
+          interaction: {{ mode: "index", intersect: false }},
+          plugins: {{
+            legend: {{ display: false }},
+            tooltip: {{
+              callbacks: {{
+                label: (item) => item.parsed.y + " s · " + statuses[item.dataIndex]
+              }}
+            }}
+          }},
+          scales: {{
+            y: {{ beginAtZero: true, title: {{ display: true, text: "seconds" }} }},
+            x: {{ ticks: {{ maxTicksLimit: 6 }} }}
+          }}
         }}
-      }}
-    }});"""
+      }});
+    }})();"""
 
 
 PAGE_TEMPLATE = """<!DOCTYPE html>
