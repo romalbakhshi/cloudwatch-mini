@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: cloudwatch-mini
@@ -16,6 +18,9 @@ concurrency:
 jobs:
   monitor:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Get the code
@@ -42,3 +47,15 @@ jobs:
           git add history.json
           git commit -m "Update history" || echo "Nothing to save"
           git push
+
+      - name: Build the status page
+        run: python build_page.py
+
+      - name: Upload the status page
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Publish the status page
+        id: deployment
+        uses: actions/deploy-pages@v4
