@@ -70995,5 +70995,32 @@
     "checked_at": "2026-12-08T18:20:46",
     "status": "DOWN",
     "error": "ConnectionError"
+  },
+  {
+    "url": "https://www.redi-school.org",
+    "checked_at": "2026-12-08T18:25:30",
+    "status_code": 200,
+    "seconds": 0.29,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.youtube.com",
+    "checked_at": "2026-12-08T18:25:30",
+    "status_code": 200,
+    "seconds": 0.12,
+    "status": "UP"
+  },
+  {
+    "url": "https://www.redi-school.org/abcxyz123",
+    "checked_at": "2026-12-08T18:25:31",
+    "status_code": 503,
+    "seconds": 0.04,
+    "status": "PROBLEM"
+  },
+  {
+    "url": "https://www.this-site-does-not-exist-12345.com",
+    "checked_at": "2026-12-08T18:25:31",
+    "status": "DOWN",
+    "error": "ConnectionError"
   }
 ]
